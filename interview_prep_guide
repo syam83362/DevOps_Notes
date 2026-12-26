@@ -1,0 +1,46 @@
+1. Core fundamentals
+1. Linux
+2. Networking
+3. Operating Systems
+4. Shell Scripting (Bash)
+5. Git & GitHub
+2. DevOps tools
+6. Docker
+7. Kubernetes
+8. Jenkins
+9. GitHub Actions
+10. Ansible
+11. Terraform
+12. CI/CD Pipelines
+13. Nginx
+14. Maven & Build Tools
+3. AWS Cloud
+15. AWS Fundamentals
+16. IAM
+17. EC2
+18. VPC
+19. S3
+20. Load Balancers (ALB/NLB)
+21. Auto Scaling Groups
+22. Route 53
+23. RDS
+24. CloudWatch & CloudTrail
+25. EBS & EFS
+26. Lambda
+27. SNS & SQS
+28. Security Groups & NACLs
+4. Advanced / Supporting topics
+29. Monitoring & Logging (Prometheus, Grafana)
+30. Infrastructure as Code
+31. Cloud Security
+32. High Availability & Disaster Recovery
+33. Microservices & Distributed Systems
+34. Troubleshooting & Incident Management
+5. Practical interview preparation
+35. Real-time DevOps Scenarios
+36. AWS Architecture Scenarios
+37. CI/CD Pipeline Scenarios
+38. Production Troubleshooting
+39. Deployment Strategies (Blue-Green, Rolling, Canary)
+40. DevOps Project Explanation
+41. HR & Managerial Interview Questions
