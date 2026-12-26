@@ -1,46 +1,136 @@
-1. Core fundamentals
-1. Linux
-2. Networking
-3. Operating Systems
-4. Shell Scripting (Bash)
-5. Git & GitHub
-2. DevOps tools
-6. Docker
-7. Kubernetes
-8. Jenkins
-9. GitHub Actions
-10. Ansible
-11. Terraform
-12. CI/CD Pipelines
-13. Nginx
-14. Maven & Build Tools
-3. AWS Cloud
-15. AWS Fundamentals
-16. IAM
-17. EC2
-18. VPC
-19. S3
-20. Load Balancers (ALB/NLB)
-21. Auto Scaling Groups
-22. Route 53
-23. RDS
-24. CloudWatch & CloudTrail
-25. EBS & EFS
-26. Lambda
-27. SNS & SQS
-28. Security Groups & NACLs
-4. Advanced / Supporting topics
-29. Monitoring & Logging (Prometheus, Grafana)
-30. Infrastructure as Code
-31. Cloud Security
-32. High Availability & Disaster Recovery
-33. Microservices & Distributed Systems
-34. Troubleshooting & Incident Management
-5. Practical interview preparation
-35. Real-time DevOps Scenarios
-36. AWS Architecture Scenarios
-37. CI/CD Pipeline Scenarios
-38. Production Troubleshooting
-39. Deployment Strategies (Blue-Green, Rolling, Canary)
-40. DevOps Project Explanation
-41. HR & Managerial Interview Questions
+# DevOps Interview Preparation Guide
+
+Use this file to collect clear, topic-wise YouTube resources. Add links beneath each topic and keep one link per bullet.
+
+## 1. Core Fundamentals
+
+### 1.1 Linux
+- YouTube links:
+
+### 1.2 Networking
+- YouTube links:
+
+### 1.3 Operating Systems
+- YouTube links:
+
+### 1.4 Shell Scripting (Bash)
+- YouTube links:
+
+### 1.5 Git & GitHub
+- YouTube links:
+
+## 2. DevOps Tools
+
+### 2.1 Docker
+- YouTube links:
+
+### 2.2 Kubernetes
+- YouTube links:
+
+### 2.3 Jenkins
+- YouTube links:
+
+### 2.4 GitHub Actions
+- YouTube links:
+
+### 2.5 Ansible
+- YouTube links:
+
+### 2.6 Terraform
+- YouTube links:
+
+### 2.7 CI/CD Pipelines
+- YouTube links:
+
+### 2.8 Nginx
+- YouTube links:
+
+### 2.9 Maven & Build Tools
+- YouTube links:
+
+## 3. AWS Cloud
+
+### 3.1 AWS Fundamentals
+- YouTube links:
+
+### 3.2 IAM
+- YouTube links:
+
+### 3.3 EC2
+- YouTube links:
+
+### 3.4 VPC
+- YouTube links:
+
+### 3.5 S3
+- YouTube links:
+
+### 3.6 Load Balancers (ALB/NLB)
+- YouTube links:
+
+### 3.7 Auto Scaling Groups
+- YouTube links:
+
+### 3.8 Route 53
+- YouTube links:
+
+### 3.9 RDS
+- YouTube links:
+
+### 3.10 CloudWatch & CloudTrail
+- YouTube links:
+
+### 3.11 EBS & EFS
+- YouTube links:
+
+### 3.12 Lambda
+- YouTube links:
+
+### 3.13 SNS & SQS
+- YouTube links:
+
+### 3.14 Security Groups & NACLs
+- YouTube links:
+
+## 4. Advanced and Supporting Topics
+
+### 4.1 Monitoring & Logging (Prometheus, Grafana)
+- YouTube links:
+
+### 4.2 Infrastructure as Code
+- YouTube links:
+
+### 4.3 Cloud Security
+- YouTube links:
+
+### 4.4 High Availability & Disaster Recovery
+- YouTube links:
+
+### 4.5 Microservices & Distributed Systems
+- YouTube links:
+
+### 4.6 Troubleshooting & Incident Management
+- YouTube links:
+
+## 5. Practical Interview Preparation
+
+### 5.1 Real-time DevOps Scenarios
+- YouTube links:
+
+### 5.2 AWS Architecture Scenarios
+- YouTube links:
+
+### 5.3 CI/CD Pipeline Scenarios
+- YouTube links:
+
+### 5.4 Production Troubleshooting
+- YouTube links:
+
+### 5.5 Deployment Strategies (Blue-Green, Rolling, Canary)
+- YouTube links:
+
+### 5.6 DevOps Project Explanation
+- YouTube links:
+
+### 5.7 HR & Managerial Interview Questions
+- YouTube links:
